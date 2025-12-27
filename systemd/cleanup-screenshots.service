@@ -1,0 +1,8 @@
+[Unit]
+Description=Clean old Hyprshot Screenshots
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python "/home/rickegss/Área de trabalho/Programming/Python/screenshot_cleanup/scr_collector.py"
+Environment=DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+Environment=WAYLAND_DISPLAY=wayland-1

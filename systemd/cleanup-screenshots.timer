@@ -1,0 +1,9 @@
+[Unit]
+Description=Run cleanup-screenshots weekly
+
+[Timer]
+OnCalendar=Sun *-*-* 00:00:00 # <- Set for Sunday at 00:00AM
+Persistent=true
+
+[Install]
+WantedBy=timers.target
